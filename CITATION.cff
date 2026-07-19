@@ -1,0 +1,47 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite the CAOC-Fusion manuscript."
+title: "CAOC-Fusion"
+type: software
+version: 1.0.0
+date-released: 2026-07-19
+url: "https://github.com/sakumaaaaaa/CAOC-Fusion"
+repository-code: "https://github.com/sakumaaaaaa/CAOC-Fusion"
+authors:
+  - family-names: Li
+    given-names: Xiaotian
+  - family-names: Zhang
+    given-names: Zuowei
+  - family-names: Yang
+    given-names: Yiying
+  - family-names: Nan
+    given-names: Peiqi
+  - family-names: Cui
+    given-names: Chengyu
+  - family-names: Ma
+    given-names: Yuanbiao
+  - family-names: Ma
+    given-names: Weidong
+  - family-names: Yang
+    given-names: Shimei
+preferred-citation:
+  type: article
+  title: "CAOC-Fusion: HSI-MSI Semantic Segmentation Based on Conflict-Residual Fusion and Classwise Prediction Selection"
+  authors:
+    - family-names: Li
+      given-names: Xiaotian
+    - family-names: Zhang
+      given-names: Zuowei
+    - family-names: Yang
+      given-names: Yiying
+    - family-names: Nan
+      given-names: Peiqi
+    - family-names: Cui
+      given-names: Chengyu
+    - family-names: Ma
+      given-names: Yuanbiao
+    - family-names: Ma
+      given-names: Weidong
+    - family-names: Yang
+      given-names: Shimei
+  year: 2026
+  journal: Remote Sensing
